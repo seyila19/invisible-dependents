@@ -1,0 +1,312 @@
+{
+  "project": "Invisible Dependents",
+  "status": "Independent proposed campaign. No live campaign, spend, keyword-volume estimates, observed performance or approval.",
+  "settings": {
+    "network": "Google Search only initially; review partners separately",
+    "geo": "Eligible Canadian locations; start English-language pilot where PolicyMe supports sales; confirm Quebec/French requirements separately.",
+    "match_strategy": "Start exact and phrase; monitor close variants and expand after quality/conversion signals.",
+    "bidding": "Choose using actual account baselines and reliable conversion tracking; no assumed budget or target CPA.",
+    "conversion": "Optimize toward deepest reliable qualifying event; quote handoff is not a quote start.",
+    "destinations": "Proposed routes for future microsite demo only. Do not use as real advertising destinations. Actual PolicyMe URLs and review required."
+  },
+  "ad_groups": [
+    {
+      "id": "dependents",
+      "name": "Nontraditional dependents",
+      "intent": "Need recognition",
+      "belief": "Life insurance is mainly for people with children or a mortgage.",
+      "hypothesis": "Responsibility-led copy may surface qualified prospects who do not identify with conventional life-stage messaging.",
+      "path": [
+        "life-insurance",
+        "family-support"
+      ],
+      "destination": "Financial responsibility landing page",
+      "demo_route": "/demo?intent=dependents&utm_source=google&utm_medium=cpc&utm_campaign=invisible_dependents&utm_content=dependents",
+      "keywords": {
+        "exact": [
+          "life insurance without children",
+          "life insurance supporting parents",
+          "life insurance for single adults"
+        ],
+        "phrase": [
+          "do i need life insurance if single",
+          "life insurance if i support my parents",
+          "life insurance financial dependents"
+        ]
+      },
+      "headlines": [
+        "Life Insurance Without Kids",
+        "Who Relies on Your Income?",
+        "Life Insurance for Singles",
+        "Supporting Family Financially?",
+        "Explore Term Life Insurance",
+        "Think Beyond the Household",
+        "Family Support and Insurance",
+        "Understand Your Options",
+        "Life Insurance and Dependents",
+        "Explore Your Protection Needs"
+      ],
+      "descriptions": [
+        "Life insurance may be relevant when family members depend on your income. Learn more.",
+        "Explore term life insurance in the context of financial support, not just life milestones.",
+        "Consider who relies on your income and whether existing protection meets their needs.",
+        "Assess family responsibilities and explore life insurance options without obligation."
+      ],
+      "negatives": {
+        "exact": [
+          "buy life insurance for my parents",
+          "life insurance for elderly parents",
+          "life insurance for children"
+        ],
+        "phrase": []
+      },
+      "diagnostic": "Qualified assessment starts per paid visit",
+      "preview": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "beneficiaries",
+      "name": "International beneficiaries",
+      "intent": "Uncertainty reduction",
+      "belief": "Canadian life insurance may not be relevant if my family lives abroad.",
+      "hypothesis": "Clear information about overseas beneficiaries may reduce uncertainty and support informed quote progression.",
+      "path": [
+        "life-insurance",
+        "beneficiaries"
+      ],
+      "destination": "Cross-border beneficiary guide, then optional assessment",
+      "demo_route": "/demo?intent=beneficiaries&utm_source=google&utm_medium=cpc&utm_campaign=invisible_dependents&utm_content=beneficiaries",
+      "keywords": {
+        "exact": [
+          "life insurance beneficiary abroad",
+          "can beneficiary live outside canada",
+          "canadian life insurance overseas beneficiary"
+        ],
+        "phrase": [
+          "life insurance beneficiary overseas",
+          "life insurance family abroad",
+          "life insurance payout to foreign beneficiary"
+        ]
+      },
+      "headlines": [
+        "Canadian Family Protection",
+        "Overseas Beneficiaries",
+        "Can Beneficiaries Live Abroad?",
+        "Canadian Life Insurance",
+        "Explore Beneficiary Options",
+        "Life Insurance Across Borders",
+        "Understand Payout Rules",
+        "Family Beyond Borders",
+        "Term Life Insurance in Canada",
+        "Named Beneficiary Guide"
+      ],
+      "descriptions": [
+        "Learn about overseas beneficiaries and what to check with a Canadian life insurer.",
+        "Explore how beneficiary location may affect claims documentation and payment timing.",
+        "Understand beneficiary options, then consider whether term life insurance fits your needs.",
+        "Eligibility and payment requirements vary. Confirm details with a licensed advisor."
+      ],
+      "negatives": {
+        "exact": [
+          "life insurance claim status",
+          "policyme claims",
+          "life insurance for non residents"
+        ],
+        "phrase": [
+          "travel insurance",
+          "visitor insurance",
+          "expat health insurance"
+        ]
+      },
+      "diagnostic": "Guide-to-qualified-quote starts; separately measure informational exits",
+      "preview": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "support",
+      "name": "Financial support",
+      "intent": "Needs assessment",
+      "belief": "Recurring family support feels like a monthly expense rather than a long-term commitment.",
+      "hypothesis": "Making planned support tangible may improve informed consideration without overstating coverage needs.",
+      "path": [
+        "life-insurance",
+        "support"
+      ],
+      "destination": "Support Continuity Calculator",
+      "demo_route": "/demo?intent=support&utm_source=google&utm_medium=cpc&utm_campaign=invisible_dependents&utm_content=support",
+      "keywords": {
+        "exact": [
+          "life insurance family support",
+          "life insurance income replacement",
+          "life insurance for financial dependents"
+        ],
+        "phrase": [
+          "life insurance to protect family income",
+          "how much life insurance for dependents",
+          "life insurance for family financial support"
+        ]
+      },
+      "headlines": [
+        "Every Month Adds Up",
+        "Estimate Your Family Support",
+        "Explore Life Insurance Needs",
+        "Protect the Support You Give",
+        "Consider Family Commitments",
+        "Family Support Calculator",
+        "Understand Your Financial Role",
+        "Explore Term Life Coverage",
+        "Who Depends on Your Income?",
+        "Plan for Family Protection"
+      ],
+      "descriptions": [
+        "Estimate planned family support and consider your existing financial protection.",
+        "Explore recurring family commitments before deciding whether life insurance makes sense.",
+        "Use an educational support estimate. It is not a recommended insurance coverage amount.",
+        "Consider savings, existing coverage and family needs before exploring a term life quote."
+      ],
+      "negatives": {
+        "exact": [
+          "money transfer calculator",
+          "currency exchange calculator",
+          "child support calculator"
+        ],
+        "phrase": [
+          "send money online",
+          "remittance exchange rate"
+        ]
+      },
+      "diagnostic": "Assessment-to-quote progression and qualified starts per paid visit",
+      "preview": [
+        1,
+        2,
+        5
+      ]
+    }
+  ],
+  "campaign_negatives": {
+    "phrase": [
+      "insurance jobs",
+      "insurance careers",
+      "insurance license exam",
+      "insurance agent training",
+      "life insurance definition pdf",
+      "money transfer promo code",
+      "travel insurance",
+      "pet insurance"
+    ],
+    "exact": [
+      "policyme login",
+      "policyme customer service",
+      "policyme claim status"
+    ]
+  },
+  "experiments": [
+    {
+      "id": "E1",
+      "name": "Creative territory screen",
+      "control": "Conventional family-protection creative",
+      "challenger": "Identity, continuity, salience, uncertainty concepts",
+      "hold_constant": "Eligible geography, placements, landing page, CTA, bid approach and comparable exposure; randomized allocation where feasible.",
+      "primary": "Qualified quote starts per randomized exposed user (or cost per qualified quote start as a diagnostic if exposure denominators are unavailable).",
+      "diagnostic": "CTR, CPC, assessment starts and completions. Compare complete creative packages, not isolated mechanisms.",
+      "decision": "Advance concepts with credible improvement in qualified progression, not clicks alone. Prespecify MDE and sample size using internal baseline."
+    },
+    {
+      "id": "E2",
+      "name": "Isolate landing-page framing",
+      "control": "Conventional family-protection headline",
+      "challenger": "Who relies on your income?",
+      "hold_constant": "Same traffic source, page layout, CTA, content and assessment; randomize visitors.",
+      "primary": "Qualified quote starts per randomized landing visitor.",
+      "diagnostic": "Comprehension, assessment starts and completion.",
+      "decision": "Advance only if quote progression improves without a material decline in comprehension or suitability."
+    },
+    {
+      "id": "E3",
+      "name": "Test support calculator",
+      "control": "Same winning landing page with direct quote CTA",
+      "challenger": "Same page with optional support assessment and quote CTA",
+      "hold_constant": "Same messaging, traffic and quote destination; randomize visitors.",
+      "primary": "Qualified quote starts per randomized landing visitor.",
+      "diagnostic": "Assessment completion, abandonment, time to quote; track direct quote bypass.",
+      "decision": "Retain the calculator only if it adds value relative to its friction."
+    },
+    {
+      "id": "E4",
+      "name": "Search incrementality",
+      "control": "Existing acquisition campaigns / holdout",
+      "challenger": "New non-brand intent clusters",
+      "hold_constant": "Coordinate negatives and query overlap; use randomized campaign experiment or matched geo holdout where feasible.",
+      "primary": "Incremental placed policies and incremental CAC.",
+      "diagnostic": "Search terms, query overlap, cost per qualified quote start, application and placement rates.",
+      "decision": "Scale only if incremental contribution justifies incremental acquisition cost; internal threshold required."
+    }
+  ],
+  "events": [
+    {
+      "event": "landing_view",
+      "meaning": "First page view of proposed campaign destination"
+    },
+    {
+      "event": "assessment_start",
+      "meaning": "Visitor opens optional support assessment"
+    },
+    {
+      "event": "assessment_complete",
+      "meaning": "Assessment summary displayed; no raw answers in ad pixels"
+    },
+    {
+      "event": "quote_handoff",
+      "meaning": "Visitor clicks to existing quote journey; not a quote start"
+    },
+    {
+      "event": "quote_start",
+      "meaning": "Actual quote flow begins; requires PolicyMe integration"
+    },
+    {
+      "event": "qualified_quote_start",
+      "meaning": "Actual quote begins and meets agreed eligibility/quality definition; internal integration needed"
+    },
+    {
+      "event": "application_submit",
+      "meaning": "Application submitted; internal integration needed"
+    },
+    {
+      "event": "policy_placed",
+      "meaning": "Policy issued and in force per agreed definition; internal CRM needed"
+    }
+  ],
+  "privacy": "Use consented, minimal measurement; no support amounts, recipient identity, country, health, marital or family status in advertising tags, URLs or user lists. Demo routes only contain creative/intent identifiers. No live tracking in this artifact.",
+  "sources": [
+    {
+      "label": "Google RSA requirements",
+      "url": "https://support.google.com/google-ads/answer/7684791?hl=en"
+    },
+    {
+      "label": "Google keyword matching",
+      "url": "https://support.google.com/google-ads/answer/7478529?hl=en"
+    },
+    {
+      "label": "Google negative keywords",
+      "url": "https://support.google.com/google-ads/answer/2453972/about-negative-keywords"
+    },
+    {
+      "label": "Google personalized advertising restrictions",
+      "url": "https://support.google.com/adspolicy/answer/143465"
+    },
+    {
+      "label": "PolicyMe life insurance calculator",
+      "url": "https://www.policyme.com/life-insurance-calculator"
+    },
+    {
+      "label": "PolicyMe beneficiary guide",
+      "url": "https://www.policyme.com/blog/life-insurance-beneficiary-rules-and-payouts"
+    }
+  ]
+}
